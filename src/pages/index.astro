@@ -49,6 +49,7 @@
       <a href="#platform">platform</a>
       <a href="#start">install</a>
       <a href="/docs/">docs</a>
+      <a href="#contribute">contribute</a>
       <a href="https://github.com/zaentrum/zaentrum">github</a>
     </nav>
   </div>
@@ -225,6 +226,46 @@
       <a class="nc-btn nc-btn--default" href="/docs/operator/">operator &amp; cr</a>
       <a class="nc-btn nc-btn--default" href="/docs/reference-demo/">reference demo</a>
       <a class="nc-btn nc-btn--default" href="/docs/troubleshooting/">troubleshooting</a>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── contribute ───────────────────────── -->
+<section id="contribute" class="section">
+  <div class="wrap">
+    <h2 class="sec-title"><span class="chev">&gt;</span> build it with us</h2>
+    <p class="sec-lede">zaentrum is built in the open, most of it by coding agents working from a written specification, and a maintainer reviews every change. bring an agent of your own: you choose the work, your agent does it, you read what it did.</p>
+
+    <div class="start-grid">
+      <div class="start-col">
+        <div class="start-head">four steps</div>
+        <ol class="start-steps">
+          <li>read the <a href="https://github.com/zaentrum/.github/blob/main/CONTRIBUTING.md">guide to contributing</a> and <a href="https://github.com/zaentrum/zaentrum/blob/main/AGENTS.md">building from the specification</a>.</li>
+          <li>pick one issue on the <a href="https://github.com/orgs/zaentrum/projects/1">board</a>, say you take it, and wait until it is assigned to you.</li>
+          <li>fork its repository and start your agent there with the first prompt.</li>
+          <li>read what your agent did, then open the pull request: the checks run, a maintainer reviews and merges.</li>
+        </ol>
+      </div>
+
+      <div class="start-col">
+        <div class="start-head">the first prompt</div>
+        <p class="start-cap">fill in the repository and the issue, and give it to your agent.</p>
+        <div class="term">
+          <div class="term-bar"><span>prompt</span></div>
+          <pre class="term-body">You are working on zaentrum, in my fork of
+zaentrum/&lt;repository&gt;. Your task is issue #&lt;number&gt;.
+Read CONTRIBUTING.md, zaentrum's AGENTS.md and this
+repository's AGENTS.md, and follow them. Change only
+what the issue needs, with a test that fails without
+it; run the build and the tests; never write a host,
+a person's name, a secret or a real film's title.
+Tell me what you changed and tested: I open the
+pull request.</pre>
+        </div>
+        <p class="start-note">
+          the full prompt, what you need and what a maintainer checks:&#32;<a href="/docs/contributing/">building zaentrum with us →</a>
+        </p>
+      </div>
     </div>
   </div>
 </section>
